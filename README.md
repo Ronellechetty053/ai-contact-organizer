@@ -40,3 +40,6 @@ Real customer names and phone numbers are not included in this public demonstrat
 
 ## Why I Built This
 I am learning how AI can solve practical administrative and business problems and reduce repetitive work.
+
+## My Contribution
+I identified a repetitive business administration problem and designed a workflow to solve it using AI-assisted data organisation and automation. I defined the required naming conventions, contact structure, privacy requirements and output format, tested the workflow with sample data, and documented the process. AI was used as a development and problem-solving assistant while I directed the workflow and requirements.
